@@ -8,3 +8,7 @@ b. URL "amqp://guest:guest@localhost:5672" digunakan untuk menghubungkan program
 
 # Running RabbitMQ
 ![Running RabbitMQ](./assets/images/running-rabbitmq.png)
+
+# Running PubSub
+![Running PubSub](./assets/images/running-pubsub.png)
+Dalam gambar di atas, kita dapat melihat bahwa program publisher berhasil mengirimkan 5 pesan ke message broker, dan program subscriber berhasil menerima 5 pesan tersebut. Pesan-pesan yang dikirimkan oleh publisher tersebut diterima oleh subscriber dan ditampilkan di konsol. Hal ini menunjukkan bahwa komunikasi antara publisher dan subscriber melalui message broker berhasil dilakukan menggunakan protokol AMQP.
