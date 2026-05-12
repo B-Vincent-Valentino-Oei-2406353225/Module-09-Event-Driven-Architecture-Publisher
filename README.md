@@ -1,0 +1,7 @@
+# Reflection
+
+a. Dalam satu kali run, program publisher akan mengirimkan 5 pesan ke message broker. Setiap pesan berisi string saling berbeda.
+
+b. URL "amqp://guest:guest@localhost:5672" digunakan untuk menghubungkan program publisher dengan message broker menggunakan protokol AMQP. URL ini memiliki format yang serupa dengan database URL atau SSH URL, yang terdiri dari username, password, host, dan port. Dalam hal ini:
+- "guest:guest" adalah username dan password yang digunakan untuk autentikasi dengan message broker. Dalam contoh ini, username dan password yang digunakan adalah "guest".
+- "localhost:5672" adalah alamat dan port dari message broker yang akan dihubungkan. "localhost" merujuk pada komputer lokal tempat program publisher berjalan, dan "5672" adalah port default yang digunakan oleh RabbitMQ untuk komunikasi AMQP. Jadi, URL ini digunakan untuk menghubungkan program publisher dengan RabbitMQ yang berjalan di komputer lokal menggunakan username dan password "guest". URL ini juga digunakan dalam program subscriber untuk menghubungkan dengan message broker yang sama, sehingga kedua program dapat berkomunikasi melalui message broker tersebut.
